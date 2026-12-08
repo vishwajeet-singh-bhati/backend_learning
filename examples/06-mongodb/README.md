@@ -1,0 +1,2 @@
+# MongoDB catalogue and ORM lab
+Run `mongosh YOUR_LOCAL_TEST_URI catalogue.js` against a disposable database. Script uses a dedicated demo database and upserts sample products. For Prisma, follow the official [quickstart](https://www.prisma.io/docs/getting-started) for your installed version, map the week-5 relational schema, and commit the generated migrations. The reference is not a generated Prisma project.

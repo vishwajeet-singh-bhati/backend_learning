@@ -1,0 +1,15 @@
+services:
+  app:
+    build: .
+    ports: ["127.0.0.1:3000:3000"]
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: course
+      POSTGRES_PASSWORD: local_disposable_only
+      POSTGRES_DB: course
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+  redis:
+    image: redis:7
+volumes:
+  pgdata:

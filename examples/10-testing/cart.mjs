@@ -1,0 +1,1 @@
+export function total(items){return items.reduce((sum,item)=>{if(!Number.isSafeInteger(item.price)||item.price<0||!Number.isSafeInteger(item.quantity)||item.quantity<1)throw Error('Invalid item');const value=sum+item.price*item.quantity;if(!Number.isSafeInteger(value))throw Error('Overflow');return value;},0);}

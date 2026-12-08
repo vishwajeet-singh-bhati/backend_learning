@@ -1,0 +1,2 @@
+# Node.js and TypeScript
+Run `node event-loop.mjs` and predict the output. `node tasks.mjs add "Read docs"`, `node tasks.mjs list`, `node tasks.mjs done ID`, `node tasks.mjs remove ID` (replace ID with printed ID). Assumes a single writer. Override `TASK_FILE` to use an isolated file. `node compress.mjs INPUT OUTPUT.gz` uses streams; supply your own synthetic input. For TS: `npm init -y && npm install -D typescript`, then `npx tsc --strict --noEmit types.ts`.

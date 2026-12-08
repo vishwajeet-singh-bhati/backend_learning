@@ -1,0 +1,2 @@
+# Authentication primitives
+Run `node --test tokens.test.mjs`. These functions create random bearer tokens and store SHA-256 digests of high-entropy tokens. They are not password hashing functions and not an authentication service. Use Argon2id/bcrypt for passwords, maintained JOSE/OIDC libraries, DB-backed atomic consumption and appropriate session protection. The assignment builds those components; never deploy this helper alone.

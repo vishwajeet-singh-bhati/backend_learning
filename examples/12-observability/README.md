@@ -1,0 +1,2 @@
+# Local metrics and proxy
+Run `docker compose up --build -d` and `curl http://127.0.0.1:8080/health`. Prometheus is at `http://127.0.0.1:9090`; query `rate(course_http_requests_total[1m])`. Grafana at `http://127.0.0.1:3001` is a local demo (set/change initial credentials before use); add Prometheus data source `http://prometheus:9090`. This illustrates counters, not complete instrumentation: add histograms, status labels, structured logs and OpenTelemetry in the assignment. The stack is not exposed beyond loopback. Stop with `docker compose down`.

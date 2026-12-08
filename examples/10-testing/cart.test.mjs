@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {total} from './cart.mjs';
+test('empty',()=>assert.equal(total([]),0));test('price in minor units',()=>assert.equal(total([{price:150,quantity:2}]),300));test('negative quantity',()=>assert.throws(()=>total([{price:150,quantity:-2}])));test('overflow',()=>assert.throws(()=>total([{price:Number.MAX_SAFE_INTEGER,quantity:2}])));

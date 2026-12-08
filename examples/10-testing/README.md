@@ -1,0 +1,2 @@
+# Tests and benchmarks
+`node --test cart.test.mjs` runs dependency-free unit tests. Install k6 using its official guide, start the week 1 HTTP server and run `k6 run load.js` (local only). Thresholds are illustrative targets, not reported measurements. Use the week 3 API tests as an integration starting point and port to Jest/Supertest as an assignment.

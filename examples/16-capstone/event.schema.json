@@ -1,0 +1,1 @@
+{"type":"object","additionalProperties":false,"required":["eventId","occurredAt","type","score"],"properties":{"eventId":{"type":"string","format":"uuid"},"occurredAt":{"type":"string","format":"date-time"},"type":{"enum":["synthetic-warning","synthetic-normal"]},"score":{"type":"number","minimum":0,"maximum":1}}}

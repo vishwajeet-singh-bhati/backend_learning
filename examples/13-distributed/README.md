@@ -1,0 +1,2 @@
+# Hashing and bounded retries
+`node hashing.mjs` compares remapping after adding a node, using deterministic keys and 100 virtual nodes per physical node. `node --test retry.test.mjs` tests bounded retries. This retry helper requires an operation to honor the supplied AbortSignal for cancellation; the timeout bounds waiting even if an operation ignores cancellation, but does not stop its side effects. Do not retry non-idempotent writes without a stable key. Implement a circuit breaker separately as the assignment.

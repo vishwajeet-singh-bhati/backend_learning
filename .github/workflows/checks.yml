@@ -1,0 +1,14 @@
+name: Course example checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test examples/07-auth/*.test.mjs examples/10-testing/*.test.mjs examples/13-distributed/*.test.mjs examples/14-events/*.test.mjs
+      - run: node examples/13-distributed/hashing.mjs

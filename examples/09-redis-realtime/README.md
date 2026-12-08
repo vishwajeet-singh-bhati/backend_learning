@@ -1,0 +1,2 @@
+# Redis, queues and SSE
+With local Redis running, try `redis-cli --eval limiter.lua course:limit , 10 60` repeatedly (dedicated demo key). Run `node sse.mjs` and `curl -N http://127.0.0.1:3000/events` in another terminal. It is an unauthenticated local progress demo with no replay. For BullMQ install `npm install bullmq` in this folder and run `node queue.mjs` with local Redis; example jobs simulate work only and must not be treated as durable business side effects. Use an isolated Redis instance.

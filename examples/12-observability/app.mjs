@@ -1,0 +1,2 @@
+import http from 'node:http';let count=0;
+http.createServer((req,res)=>{if(req.url==='/metrics'){res.writeHead(200,{'Content-Type':'text/plain; version=0.0.4'}).end(`# HELP course_http_requests_total Non-metrics requests\n# TYPE course_http_requests_total counter\ncourse_http_requests_total ${count}\n`);return;}count++;res.writeHead(req.url==='/health'?200:404).end('ok');}).listen(3000,'0.0.0.0');

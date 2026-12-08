@@ -1,0 +1,5 @@
+syntax = "proto3";
+package course.inventory.v1;
+service Inventory { rpc Reserve(ReserveRequest) returns (ReserveReply); }
+message ReserveRequest { string order_id = 1; string product_id = 2; uint32 quantity = 3; }
+message ReserveReply { bool reserved = 1; string reservation_id = 2; }

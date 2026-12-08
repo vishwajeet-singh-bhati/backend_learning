@@ -1,0 +1,2 @@
+# Raw HTTP server
+Run `node server.mjs`, then in another terminal `curl -i http://127.0.0.1:3000/health` and `curl -i -H 'Content-Type: application/json' -d '{"hello":"world"}' http://127.0.0.1:3000/echo`. Try malformed JSON and oversized input. Stop with Ctrl+C. This is a local teaching server, not a public deployment. The body limit is checked before parsing; the client must use JSON for POST.

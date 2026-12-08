@@ -1,0 +1,2 @@
+# PostgreSQL checkout
+In a disposable PostgreSQL database, run `psql YOUR_LOCAL_TEST_DATABASE -f schema.sql`. Execute statements in `checkout.sql` manually, replacing example IDs if needed. Use two sessions for race tests. The schema is intentionally minimal and intended for a fresh test DB. `checkout.sql` uses an all-or-nothing statement: no order if stock cannot be reserved. Add multi-item checkout and idempotency in your assignment.

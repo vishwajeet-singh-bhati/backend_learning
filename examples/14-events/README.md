@@ -1,0 +1,2 @@
+# Event-driven patterns
+Run `node --test duplicate.test.mjs` for an in-memory duplicate-delivery simulation; it does not demonstrate durable crash recovery. `outbox.sql` is a standalone disposable PostgreSQL demo. `inventory.proto` is a contract to generate with your chosen gRPC language tools. `deployment.yaml` is a local Kubernetes example using an illustrative nginx image; apply only to a disposable local cluster and delete it afterward. Real broker setup, relay, Saga, DLQ and gRPC implementation are the assignment.

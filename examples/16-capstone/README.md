@@ -1,0 +1,2 @@
+# Sentinel capstone scaffold
+Run `node generate-events.mjs > synthetic-events.jsonl` to generate ten fictional event records. `event.schema.json` describes the ingestion payload; enforce format, length, authorization and time bounds with runtime validation. `schema.sql` creates a minimal relational model for a disposable PostgreSQL database. It is a design scaffold, not a running backend. Build the API, outbox relay, worker, alert feed, auth and tests as the capstone assignment. No real device information is collected by these files.
